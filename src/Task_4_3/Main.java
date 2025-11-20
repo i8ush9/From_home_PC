@@ -20,44 +20,6 @@ public class Main {
         MenuManager mm = new MenuManager();
         BasketManager bm = new BasketManager();
 
-        boolean sost = true;
-
-        while (sost) {
-
-            mm.showCatalogs();
-            int catalog = sc.nextInt();
-
-            switch (catalog) {
-                case 1:
-                    mm.showPhonesCatalog();
-                    break;
-
-                case 2:
-                    mm.showMonitorCatalog();
-                    break;
-
-                case 3:
-                    System.out.println("До свидания!");
-                    return;
-
-                default:
-                    System.out.println("Неверный выбор!");
-                    continue;
-            }
-            mm.showOptions();
-            int menuAns =sc.nextInt();
-            switch (menuAns) {
-                case 1:
-                    bm.choseAddItem();
-                    continue;
-
-                case 2:
-                    continue;
-
-                default:
-                    System.out.println("Неверный выбор!");
-                    break;
-            }
-        }
+        mm.start();
     }
 }
